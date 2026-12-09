@@ -1,7 +1,7 @@
 (defsystem "rag-backend-text"
   :version "0.2.0"
   :description "Recursive character splitter + block-tree chunker for rag-protocol"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("rag-protocol" "doc-extract-protocol" "object-store-protocol")
   :serial t
