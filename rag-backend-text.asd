@@ -12,7 +12,7 @@
   :in-order-to ((test-op (test-op "rag-backend-text/tests"))))
 
 (defsystem "rag-backend-text/tests"
-  :depends-on ("rag-backend-text" "rove")
+  :depends-on ("rag-backend-text" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
